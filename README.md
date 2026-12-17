@@ -1,5 +1,7 @@
 # guts
 
+![Guts landing page with installation commands, benchmark notes, and documentation shortcuts](docs/screenshots/landing-page.jpg)
+
 `guts` is a hyper-performance, memory-compiled structural schema validation library for Node.js, engineered entirely in native Rust.
 
 By bypassing traditional runtime parsing loops and utilizing a single-compilation blueprint architecture, `guts` delivers zero-overhead type checking, inline data coercion, custom error messaging, and non-blocking, token-by-token stream validation for AI/LLM outputs at execution speeds that heavily outperform pure JavaScript alternatives like Zod.
